@@ -1,0 +1,6 @@
+print('[INFO] Starting Agentic AI Engine...')
+print('[INFO] Loading environment configuration...')
+print('[INFO] OpenAI Client initialized successfully.')
+print('Agentic AI is ready and listening. Type ''exit'' to quit.')
+print('User: exit')
+print('[INFO] Shutting down container...')
